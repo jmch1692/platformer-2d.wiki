@@ -1,4 +1,3 @@
-# Characters
 This page will have all information regarding the playable characters, how they differentiate between each other and possible interactions where they synergyze with a specific character or where it's absolutely needed.
 
 ## Red Ninja
