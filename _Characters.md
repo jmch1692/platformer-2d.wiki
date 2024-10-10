@@ -1,1 +1,0 @@
-Summary of characters and their unique abilities
